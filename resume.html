@@ -199,6 +199,8 @@
   }
 
   @page { size: letter; margin: 0.4in; }
+  /* Print-only: the date the PDF was generated, filled in by the PDF button. */
+  .cv-gen { display: none; color: var(--meta); }
   /* The section label rides inside the first build so it never sits alone at the foot of a page. */
   .cv-proj--first { border-top: 0; padding-top: 0; }
   .cv-proj--first .cv-label { margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px solid var(--rule); }
@@ -212,6 +214,7 @@
     .cv-proj { padding: 6px 0; }
     /* Screen-only, both of them. */
     .guide, .stamp { display: none !important; }
+    .cv-gen { display: block; }
     .js .cv-rv { opacity: 1 !important; transform: none !important; transition: none !important; }
   }
 </style>
@@ -233,7 +236,7 @@
   <div class="guide" id="guide" aria-hidden="true"><span class="guide__lab">margin</span></div>
   <header class="cv-head cv-rv">
     <h1>Samie Vargas</h1>
-    <p>Austin, TX · Remote · <a href="tel:+12145873539">214-587-3539</a><br><a href="mailto:me@samievargas.com">me@samievargas.com</a> · <a href="https://samievargas.com">samievargas.com</a><br><a href="https://www.linkedin.com/in/samievargas12/">linkedin.com/in/samievargas12</a></p>
+    <p>Austin, TX · Remote · <a href="tel:+12145873539">214-587-3539</a><br><a href="mailto:me@samievargas.com">me@samievargas.com</a> · <a href="https://samievargas.com">samievargas.com</a><br><a href="https://www.linkedin.com/in/samievargas12/">linkedin.com/in/samievargas12</a><span class="cv-gen" id="cv-gen"></span></p>
   </header>
 
   <section class="cv-sec cv-rv">
@@ -466,12 +469,24 @@ loadStamp();
 // ── PDF ── The button prints this page, so the PDF is always the current
 // résumé rather than a file that can fall behind it. The @page rule above
 // sets letter with 0.4in margins; choose "Save as PDF" in the dialog.
+// The PDF carries the date it was made, on the page and in the file name,
+// set again on every print (Ctrl+P included) so it's always the current day.
+const gen = document.getElementById('cv-gen');
+const stampDate = () => {
+  const d = new Date();
+  const iso = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  gen.textContent = `Résumé generated ${d.toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric' })}`;
+  return iso;
+};
+let prevTitle = document.title;
+window.addEventListener('beforeprint', () => {
+  prevTitle = document.title;
+  document.title = `Samie Vargas Resume ${stampDate()}`;
+});
+window.addEventListener('afterprint', () => { document.title = prevTitle; });
 document.getElementById('pdf-btn').addEventListener('click', () => {
   blocks.forEach((el) => el.classList.add('is-in'));
-  const prev = document.title;
-  document.title = 'SamieVargas_Resume';
   window.print();
-  setTimeout(() => { document.title = prev; }, 500);
 });
 </script>
 
