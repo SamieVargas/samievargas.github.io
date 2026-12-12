@@ -268,11 +268,11 @@ const ROLES = [
     'Built the business unit\'s original knowledge base and rolled it out to about 150 people, the version later rebuilt for Claude.',
     'Designed and built virtual Kanban and sprint performance boards giving the team real-time visibility into account health, delivery milestones, and individual performance.',
     'Designed structured reporting cadences that gave leadership consistent visibility into retention risk, team performance, and revenue pipeline.'] },
-  { title: 'Senior Client Solutions Manager', period: 'Jul 2021 – May 2022', meta: 'Individual contributor · Senior Project Manager · 30+ concurrent engagements', bullets: [
+  { title: 'Senior Client Solutions Manager', period: 'Jul 2021 – May 2022', meta: 'Managed a team · Senior Project Manager · 30+ concurrent engagements', bullets: [
     'Managed 30+ concurrent enterprise engagements weekly across global strategy and consulting firm clients, ensuring delivery quality and positive client outcomes.',
     'Generated $1M+ in annual revenue within a flagship account through relationship development, use case expansion, and proactive engagement strategy.',
     'Designed and executed a large-scale outreach campaign engaging 700+ users, achieving the highest response rate to date.'] },
-  { title: 'Client Solutions Manager', period: 'Jul 2020 – Jul 2021', meta: 'Individual contributor · Project Manager · ~$900K annual revenue', bullets: [
+  { title: 'Client Solutions Manager', period: 'Jul 2020 – Jul 2021', meta: 'People manager · one direct report · Project Manager · ~$900K annual revenue', bullets: [
     'Managed 20+ concurrent client engagements, generating roughly $900K in annual revenue through high-quality delivery and strong stakeholder relationships.',
     'Collaborated cross-functionally to adapt to evolving client needs and deliver customized solutions aligned to client objectives.',
     'Led internal engagement initiatives through an ERG, organizing networking and community-building events.'] },
