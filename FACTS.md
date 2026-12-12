@@ -28,6 +28,8 @@ This file is the source of truth for every number, date and version that appears
 | --- | --- | --- |
 | May 2018 | Graduated, B.S.A. Biochemistry, UT Austin | resume.html |
 | Jul 2018 | Joined GLG, Client Solutions Associate | resume.html |
+| Jul 2020 | Managing people since, one direct report as Client Solutions Manager (self-reported, Samie, 12 Dec 2026) | Samie |
+| Jul 2021 | Managing a team since, as Senior Client Solutions Manager (self-reported, Samie, 12 Dec 2026) | Samie |
 | May 2022 | Team Leader | resume.html |
 | Oct 2023 | Senior Manager, Service (Senior Team Leader until the org flattened) | resume.html |
 | 2014 | Austin, since | life.html eyebrow |
@@ -75,6 +77,7 @@ This file is the source of truth for every number, date and version that appears
 | Education | B.S.A. Biochemistry (Bachelor of Science and Arts), The University of Texas at Austin, graduated May 2018 |
 | Certifications on the résumé | Anthropic AI Fluency (six courses); Databricks AI Agent Fundamentals, Generative AI Fundamentals, Databricks Fundamentals; dbt Fundamentals; Snowflake Hands-On Essentials; Google AI Professional, Advanced Data Analytics, Business Intelligence. Google Data Analytics and GA4 were dropped from the résumé on 26 Sep 2026; PMP was never held and is removed everywhere (see History) |
 | Years at GLG | eight |
+| People management | 5+ years: managing people since 2020 (one direct report) and teams since 2021, self-reported by Samie on 12 Dec 2026; the work page and résumé had shown her as an individual contributor until May 2022 |
 
 ## Field discovery (repo: SamieVargas/Field-Sales-Build, run 22 Sep 2026 unless a row says otherwise)
 
@@ -226,11 +229,11 @@ This file is the source of truth for every number, date and version that appears
 
 | Fact | Value |
 | --- | --- |
-| Header | 8 years · 6 roles · IC to people manager (six counts Junior and Senior Client Solutions Associate separately) |
+| Header | 8 years · 6 roles · 5+ years managing people (six counts Junior and Senior Client Solutions Associate separately; 5+ years is from 2020, see People management under Résumé facts) |
 | Senior Manager, Service | Oct 2023 – present; people manager; Senior Team Leader until the org flattened; $14M+ book; ~$3.5M quarterly target; 2–3 active contract renewals at a time; the work-page bullet builds AI workflows on "Claude, ChatGPT, Gemini, Copilot, and in-house GPT/Claude tools", and Copilot is UNSOURCED, since the résumé bullet names Claude, ChatGPT, Gemini and in-house tools and its Tools line has no Copilot (see Needs verification) |
 | Team Leader | May 2022 – Oct 2023; people manager; led 5 client solutions specialists while carrying a personal enterprise book; founded the Center of Excellence; built the business unit's original knowledge base and rolled it out to about 150 people |
-| Senior Client Solutions Manager | Jul 2021 – May 2022; individual contributor; 30+ concurrent enterprise engagements weekly; $1M+ annual revenue within a flagship account; an outreach campaign to 700+ users with the highest response rate to date |
-| Client Solutions Manager | Jul 2020 – Jul 2021; individual contributor; 20+ concurrent engagements; roughly $900K annual revenue (~$900K in the role line) |
+| Senior Client Solutions Manager | Jul 2021 – May 2022; managed a team (size not stated); 30+ concurrent enterprise engagements weekly; $1M+ annual revenue within a flagship account; an outreach campaign to 700+ users with the highest response rate to date |
+| Client Solutions Manager | Jul 2020 – Jul 2021; managed one direct report; 20+ concurrent engagements; roughly $900K annual revenue (~$900K in the role line) |
 | Junior to Senior Client Solutions Associate | Jul 2018 – Jun 2020; Project Analyst, then Project Associate from Jan 2019; over 10 projects weekly |
 
 ## Certifications on the work page (data/content.js CERT_LIST, copied from CERTIFICATIONS.md)
@@ -382,3 +385,4 @@ When a row changes, move the old value here with the date it stopped being curre
 | 12 Oct 2026 | Knowledge base (résumé and work page) | "Built" / "Designed" a Claude-ready knowledge base | it is a 2026 rebuild of the original knowledge base Samie built in 2022 and rolled out to about 150 people, so the Senior Manager bullet says rebuilt and the Team Leader role gains the original |
 | 12 Oct 2026 | Claude pilot | one pilot with a 60-person team through September 2026 and rollout to four more pods (about 240 people) in October | Phase 1 surfaced mid-market and growth differences in how answers and SOPs are applied, so a Phase 2 through November 2026 was added and the rollout follows it |
 | 12 Oct 2026 | Claude pilot rollout kickoff | no date, the brief's "Jan 2026 kickoff" being unclear | Samie confirmed January 2027, after Phase 2 ends in November 2026 |
+| 12 Dec 2026 | People management (work page and résumé) | Client Solutions Manager and Senior Client Solutions Manager marked individual contributor, header "IC to people manager", so management read as starting May 2022 | Samie has managed people since 2020 (one direct report) and teams since 2021, 5+ years, so those two roles say so, the work-page header says "5+ years managing people" and the résumé summary and early-roles bullet carry it |
