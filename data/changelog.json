@@ -1,9 +1,14 @@
 {
-  "generated": "2026-12-09T23:58:45Z",
+  "generated": "2026-12-12T21:17:31Z",
   "repo": "SamieVargas/samievargas.github.io",
   "first": "2026-05-20T20:37:01-05:00",
-  "total": 361,
+  "total": 362,
   "commits": [
+    {
+      "sha": "dc5efa6ef8e14dbefecb247b1b4fb4d09fbbf3a7",
+      "date": "2026-12-12T21:17:22Z",
+      "message": "Show 5+ years of people management on the site (#64)"
+    },
     {
       "sha": "fcf4c9daf7a439a13ff92e3a5c6807bb921e7345",
       "date": "2026-12-09T23:54:54Z",
@@ -48,26 +53,21 @@
       "sha": "1cbe80b67c53156698e273a3e2db6c45e8d5072f",
       "date": "2026-10-03T19:43:44Z",
       "message": "Fix the copy and small usability concerns the game reviews left open"
-    },
-    {
-      "sha": "5abd48d7da0bb8e4812f2dee039334e645a33f42",
-      "date": "2026-10-03T19:32:08Z",
-      "message": "Say 34 dbt tests and give the Pixels export its length"
     }
   ],
   "weeks": [
     0,
     0,
     0,
-    0,
+    2,
     26,
-    16,
+    14,
     15,
     0,
-    30,
-    46,
+    75,
     27,
-    8,
+    5,
+    4,
     0,
     0,
     0,
@@ -75,71 +75,71 @@
     0,
     0,
     0,
-    2
+    3
   ],
   "pages": [
     {
       "file": "index.html",
       "label": "Work",
-      "date": "2026-11-08T19:55:28Z",
-      "sha": "f4a0097f0c5d9764c21c557265986485cb0abddf",
-      "message": "Colour the homepage: green headline ending, hued pattern index, deep-green contact and domain sign-off"
+      "date": "2026-12-12T21:17:22Z",
+      "sha": "dc5efa6ef8e14dbefecb247b1b4fb4d09fbbf3a7",
+      "message": "Show 5+ years of people management on the site (#64)"
     },
     {
       "file": "life.html",
       "label": "Life",
-      "date": "2026-11-08T19:55:28Z",
-      "sha": "f4a0097f0c5d9764c21c557265986485cb0abddf",
-      "message": "Colour the homepage: green headline ending, hued pattern index, deep-green contact and domain sign-off"
+      "date": "2026-12-12T21:17:22Z",
+      "sha": "dc5efa6ef8e14dbefecb247b1b4fb4d09fbbf3a7",
+      "message": "Show 5+ years of people management on the site (#64)"
     },
     {
       "file": "resume.html",
       "label": "Résumé",
-      "date": "2026-12-09T23:54:54Z",
-      "sha": "fcf4c9daf7a439a13ff92e3a5c6807bb921e7345",
-      "message": "Stamp the résumé PDF with my name and the date it was generated"
+      "date": "2026-12-12T21:17:22Z",
+      "sha": "dc5efa6ef8e14dbefecb247b1b4fb4d09fbbf3a7",
+      "message": "Show 5+ years of people management on the site (#64)"
     },
     {
       "file": "pixels/index.html",
       "label": "Pixels replay",
-      "date": "2026-11-08T19:55:28Z",
-      "sha": "f4a0097f0c5d9764c21c557265986485cb0abddf",
-      "message": "Colour the homepage: green headline ending, hued pattern index, deep-green contact and domain sign-off"
+      "date": "2026-12-12T21:17:22Z",
+      "sha": "dc5efa6ef8e14dbefecb247b1b4fb4d09fbbf3a7",
+      "message": "Show 5+ years of people management on the site (#64)"
     },
     {
       "file": "assist/index.html",
       "label": "Assist replay",
-      "date": "2026-11-08T19:55:28Z",
-      "sha": "f4a0097f0c5d9764c21c557265986485cb0abddf",
-      "message": "Colour the homepage: green headline ending, hued pattern index, deep-green contact and domain sign-off"
+      "date": "2026-12-12T21:17:22Z",
+      "sha": "dc5efa6ef8e14dbefecb247b1b4fb4d09fbbf3a7",
+      "message": "Show 5+ years of people management on the site (#64)"
     },
     {
       "file": "apps/index.html",
       "label": "Arcade",
-      "date": "2026-11-08T19:55:28Z",
-      "sha": "f4a0097f0c5d9764c21c557265986485cb0abddf",
-      "message": "Colour the homepage: green headline ending, hued pattern index, deep-green contact and domain sign-off"
+      "date": "2026-12-12T21:17:22Z",
+      "sha": "dc5efa6ef8e14dbefecb247b1b4fb4d09fbbf3a7",
+      "message": "Show 5+ years of people management on the site (#64)"
     },
     {
       "file": "raccoon/index.html",
       "label": "Raccoon",
-      "date": "2026-11-08T19:55:28Z",
-      "sha": "f4a0097f0c5d9764c21c557265986485cb0abddf",
-      "message": "Colour the homepage: green headline ending, hued pattern index, deep-green contact and domain sign-off"
+      "date": "2026-12-12T21:17:22Z",
+      "sha": "dc5efa6ef8e14dbefecb247b1b4fb4d09fbbf3a7",
+      "message": "Show 5+ years of people management on the site (#64)"
     },
     {
       "file": "toolkit.html",
       "label": "Toolkit",
-      "date": "2026-11-08T19:55:28Z",
-      "sha": "f4a0097f0c5d9764c21c557265986485cb0abddf",
-      "message": "Colour the homepage: green headline ending, hued pattern index, deep-green contact and domain sign-off"
+      "date": "2026-12-12T21:17:22Z",
+      "sha": "dc5efa6ef8e14dbefecb247b1b4fb4d09fbbf3a7",
+      "message": "Show 5+ years of people management on the site (#64)"
     },
     {
       "file": "404.html",
       "label": "404",
-      "date": "2026-11-08T19:55:28Z",
-      "sha": "f4a0097f0c5d9764c21c557265986485cb0abddf",
-      "message": "Colour the homepage: green headline ending, hued pattern index, deep-green contact and domain sign-off"
+      "date": "2026-12-12T21:17:22Z",
+      "sha": "dc5efa6ef8e14dbefecb247b1b4fb4d09fbbf3a7",
+      "message": "Show 5+ years of people management on the site (#64)"
     }
   ],
   "notes": [
@@ -193,7 +193,7 @@
     }
   ],
   "resume": {
-    "sha": "fcf4c9daf7a439a13ff92e3a5c6807bb921e7345",
-    "date": "2026-12-09T23:54:54Z"
+    "sha": "dc5efa6ef8e14dbefecb247b1b4fb4d09fbbf3a7",
+    "date": "2026-12-12T21:17:22Z"
   }
 }
