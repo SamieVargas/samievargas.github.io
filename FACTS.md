@@ -31,7 +31,7 @@ This file is the source of truth for every number, date and version that appears
 | Jul 2020 | Managing people since, one direct report as Client Solutions Manager (self-reported, Samie, 12 Dec 2026) | Samie |
 | Jul 2021 | Managing a team since, as Senior Client Solutions Manager (self-reported, Samie, 12 Dec 2026) | Samie |
 | May 2022 | Team Leader | resume.html |
-| Oct 2023 | Senior Manager, Service (Senior Team Leader until the org flattened) | resume.html |
+| Oct 2023 | Senior Manager, Customer Success (Senior Team Leader until the org flattened; title was Senior Manager, Service until GLG renamed Service to Customer Success in Dec 2026) | resume.html |
 | 2014 | Austin, since | life.html eyebrow |
 | 2020 | Journaling daily since | content.js LIFE_FIELD |
 | 20 May 2026 | First commit of the site | toolkit.html stat |
@@ -230,7 +230,7 @@ This file is the source of truth for every number, date and version that appears
 | Fact | Value |
 | --- | --- |
 | Header | 8 years · 6 roles · 5+ years managing people (six counts Junior and Senior Client Solutions Associate separately; 5+ years is from 2020, see People management under Résumé facts) |
-| Senior Manager, Service | Oct 2023 – present; people manager; Senior Team Leader until the org flattened; $14M+ book; ~$3.5M quarterly target; 2–3 active contract renewals at a time; the work-page bullet builds AI workflows on "Claude, ChatGPT, Gemini, Copilot, and in-house GPT/Claude tools", and Copilot is UNSOURCED, since the résumé bullet names Claude, ChatGPT, Gemini and in-house tools and its Tools line has no Copilot (see Needs verification) |
+| Senior Manager, Customer Success | Oct 2023 – present; title was Senior Manager, Service until GLG renamed Service to Customer Success in Dec 2026; people manager; Senior Team Leader until the org flattened; $14M+ book; ~$3.5M quarterly target; 2–3 active contract renewals at a time; the work-page bullet builds AI workflows on "Claude, ChatGPT, Gemini, Copilot, and in-house GPT/Claude tools", and Copilot is UNSOURCED, since the résumé bullet names Claude, ChatGPT, Gemini and in-house tools and its Tools line has no Copilot (see Needs verification) |
 | Team Leader | May 2022 – Oct 2023; people manager; led 5 client solutions specialists while carrying a personal enterprise book; founded the Center of Excellence; built the business unit's original knowledge base and rolled it out to about 150 people |
 | Senior Client Solutions Manager | Jul 2021 – May 2022; managed a team (size not stated); 30+ concurrent enterprise engagements weekly; $1M+ annual revenue within a flagship account; an outreach campaign to 700+ users with the highest response rate to date |
 | Client Solutions Manager | Jul 2020 – Jul 2021; managed one direct report; 20+ concurrent engagements; roughly $900K annual revenue (~$900K in the role line) |
