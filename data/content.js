@@ -253,7 +253,7 @@ export const OFF_CLOCK = [
 export const CONTACT_CMD = ["SELECT * FROM conversations WHERE topic = 'ai'", 'dbt run --select samie.availability', 'mail me@samievargas.com'];
 
 const ROLES = [
-  { title: 'Senior Manager, Service', period: 'Oct 2023 – present', meta: 'People manager · Senior Team Leader until the org flattened · $14M+ book · ~$3.5M quarterly target', bullets: [
+  { title: 'Senior Manager, Customer Success', period: 'Oct 2023 – present', meta: 'People manager · Senior Team Leader until the org flattened · $14M+ book · ~$3.5M quarterly target', bullets: [
     'Rebuilt the business unit\'s original knowledge base for Claude over the PSF Emerging segment\'s ~110-document library, with an orientation layer that directs the model to cite each document and its date, quote compliance guidance verbatim, surface conflicting guidance rather than resolve it, respect a restricted-content boundary, and report gaps instead of inventing process; in a paired test on 10 simple requests it cut an average of three back-and-forth turns and answered accurately on all 10.',
     'Piloting it in two phases, with a 60-person Phase 1 through September 2026 that showed answers and SOPs are applied differently for mid-market and growth accounts, so Phase 2 was added through November 2026 to cover those differences, which is the go/no-go gate working as designed, before rollout to four more pods (about 240 people) in January 2027 that stays gated on no increase in back-and-forth against the paired baseline, with 1x1s with high-usage users shaping revisions.',
     'On the working group for GLG\'s company-wide Claude knowledge base, which came out of aligning with a senior BI lead on how teams across the company keep re-explaining the same things to Claude.',
@@ -262,21 +262,21 @@ const ROLES = [
     'Architect and operate a multi-metric account health system, a custom internal dashboard plus SFDC, tracking engagement pipeline, project yield, renewal risk, and health signals across the full portfolio in real time.',
     'Built AI-powered workflows using Claude, ChatGPT, Gemini, Copilot, and in-house GPT/Claude tools to accelerate analysis and output quality; drove adoption across the team.',
     'Manage 2–3 active contract renewals concurrently, owning the full lifecycle from health assessment through negotiation and close.'] },
-  { title: 'Team Leader', period: 'May 2022 – Oct 2023', meta: 'People manager · founded the Center of Excellence', bullets: [
+  { title: 'Team Leader, Customer Success', period: 'May 2022 – Oct 2023', meta: 'People manager · founded the Center of Excellence', bullets: [
     'Led a team of 5 client solutions specialists while carrying a personal enterprise book, adapting coverage to account needs and growth cycles while maintaining performance standards during scaling.',
     'Founded and scaled a Center of Excellence: lifecycle playbooks, engagement templates, escalation frameworks, and onboarding guides, adopted org-wide and reducing new manager ramp time.',
     'Built the business unit\'s original knowledge base and rolled it out to about 150 people, the version later rebuilt for Claude.',
     'Designed and built virtual Kanban and sprint performance boards giving the team real-time visibility into account health, delivery milestones, and individual performance.',
     'Designed structured reporting cadences that gave leadership consistent visibility into retention risk, team performance, and revenue pipeline.'] },
-  { title: 'Senior Client Solutions Manager', period: 'Jul 2021 – May 2022', meta: 'Managed a team · Senior Project Manager · 30+ concurrent engagements', bullets: [
+  { title: 'Senior Manager, Customer Success', period: 'Jul 2021 – May 2022', meta: 'Managed a team · Senior Project Manager · 30+ concurrent engagements', bullets: [
     'Managed 30+ concurrent enterprise engagements weekly across global strategy and consulting firm clients, ensuring delivery quality and positive client outcomes.',
     'Generated $1M+ in annual revenue within a flagship account through relationship development, use case expansion, and proactive engagement strategy.',
     'Designed and executed a large-scale outreach campaign engaging 700+ users, achieving the highest response rate to date.'] },
-  { title: 'Client Solutions Manager', period: 'Jul 2020 – Jul 2021', meta: 'People manager · one direct report · Project Manager · ~$900K annual revenue', bullets: [
+  { title: 'Manager, Customer Success', period: 'Jul 2020 – Jul 2021', meta: 'People manager · one direct report · Project Manager · ~$900K annual revenue', bullets: [
     'Managed 20+ concurrent client engagements, generating roughly $900K in annual revenue through high-quality delivery and strong stakeholder relationships.',
     'Collaborated cross-functionally to adapt to evolving client needs and deliver customized solutions aligned to client objectives.',
     'Led internal engagement initiatives through an ERG, organizing networking and community-building events.'] },
-  { title: 'Junior → Senior Client Solutions Associate', period: 'Jul 2018 – Jun 2020', meta: 'Where it started · Project Analyst, then Project Associate from Jan 2019 · 10+ projects weekly', bullets: [
+  { title: 'Junior → Senior Associate, Customer Success', period: 'Jul 2018 – Jun 2020', meta: 'Where it started · Project Analyst, then Project Associate from Jan 2019 · 10+ projects weekly', bullets: [
     'Managed over 10 projects weekly from inception to completion, ensuring timely delivery for enterprise clients.',
     'Analyzed value chains across industries to sharpen client problem-solving and execution strategies.',
     'Recruited subject matter experts across diverse industries to strengthen client engagements.'] },
