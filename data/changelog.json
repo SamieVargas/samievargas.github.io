@@ -1,9 +1,14 @@
 {
-  "generated": "2026-12-12T21:17:31Z",
+  "generated": "2026-12-14T19:33:15Z",
   "repo": "SamieVargas/samievargas.github.io",
   "first": "2026-05-20T20:37:01-05:00",
-  "total": 362,
+  "total": 363,
   "commits": [
+    {
+      "sha": "ec503f2692d565b859be169dc5878ccea6482213",
+      "date": "2026-12-14T13:32:47-06:00",
+      "message": "Retitle GLG roles to Customer Success and regenerate the résumé PDF"
+    },
     {
       "sha": "dc5efa6ef8e14dbefecb247b1b4fb4d09fbbf3a7",
       "date": "2026-12-12T21:17:22Z",
@@ -48,26 +53,20 @@
       "sha": "f9af10524a753a5d82c3fa5126d38e85b6b9244c",
       "date": "2026-10-10T17:21:58Z",
       "message": "Change contact email to me@samievargas.com"
-    },
-    {
-      "sha": "1cbe80b67c53156698e273a3e2db6c45e8d5072f",
-      "date": "2026-10-03T19:43:44Z",
-      "message": "Fix the copy and small usability concerns the game reviews left open"
     }
   ],
   "weeks": [
     0,
     0,
     0,
-    2,
-    26,
-    14,
+    24,
+    8,
+    10,
     15,
-    0,
-    75,
+    10,
+    66,
     27,
-    5,
-    4,
+    8,
     0,
     0,
     0,
@@ -75,74 +74,81 @@
     0,
     0,
     0,
-    3
+    0,
+    4
   ],
   "pages": [
     {
       "file": "index.html",
       "label": "Work",
-      "date": "2026-12-12T21:17:22Z",
-      "sha": "dc5efa6ef8e14dbefecb247b1b4fb4d09fbbf3a7",
-      "message": "Show 5+ years of people management on the site (#64)"
+      "date": "2026-12-14T13:32:47-06:00",
+      "sha": "ec503f2692d565b859be169dc5878ccea6482213",
+      "message": "Retitle GLG roles to Customer Success and regenerate the résumé PDF"
     },
     {
       "file": "life.html",
       "label": "Life",
-      "date": "2026-12-12T21:17:22Z",
-      "sha": "dc5efa6ef8e14dbefecb247b1b4fb4d09fbbf3a7",
-      "message": "Show 5+ years of people management on the site (#64)"
+      "date": "2026-12-14T13:32:47-06:00",
+      "sha": "ec503f2692d565b859be169dc5878ccea6482213",
+      "message": "Retitle GLG roles to Customer Success and regenerate the résumé PDF"
     },
     {
       "file": "resume.html",
       "label": "Résumé",
-      "date": "2026-12-12T21:17:22Z",
-      "sha": "dc5efa6ef8e14dbefecb247b1b4fb4d09fbbf3a7",
-      "message": "Show 5+ years of people management on the site (#64)"
+      "date": "2026-12-14T13:32:47-06:00",
+      "sha": "ec503f2692d565b859be169dc5878ccea6482213",
+      "message": "Retitle GLG roles to Customer Success and regenerate the résumé PDF"
     },
     {
       "file": "pixels/index.html",
       "label": "Pixels replay",
-      "date": "2026-12-12T21:17:22Z",
-      "sha": "dc5efa6ef8e14dbefecb247b1b4fb4d09fbbf3a7",
-      "message": "Show 5+ years of people management on the site (#64)"
+      "date": "2026-12-14T13:32:47-06:00",
+      "sha": "ec503f2692d565b859be169dc5878ccea6482213",
+      "message": "Retitle GLG roles to Customer Success and regenerate the résumé PDF"
     },
     {
       "file": "assist/index.html",
       "label": "Assist replay",
-      "date": "2026-12-12T21:17:22Z",
-      "sha": "dc5efa6ef8e14dbefecb247b1b4fb4d09fbbf3a7",
-      "message": "Show 5+ years of people management on the site (#64)"
+      "date": "2026-12-14T13:32:47-06:00",
+      "sha": "ec503f2692d565b859be169dc5878ccea6482213",
+      "message": "Retitle GLG roles to Customer Success and regenerate the résumé PDF"
     },
     {
       "file": "apps/index.html",
       "label": "Arcade",
-      "date": "2026-12-12T21:17:22Z",
-      "sha": "dc5efa6ef8e14dbefecb247b1b4fb4d09fbbf3a7",
-      "message": "Show 5+ years of people management on the site (#64)"
+      "date": "2026-12-14T13:32:47-06:00",
+      "sha": "ec503f2692d565b859be169dc5878ccea6482213",
+      "message": "Retitle GLG roles to Customer Success and regenerate the résumé PDF"
     },
     {
       "file": "raccoon/index.html",
       "label": "Raccoon",
-      "date": "2026-12-12T21:17:22Z",
-      "sha": "dc5efa6ef8e14dbefecb247b1b4fb4d09fbbf3a7",
-      "message": "Show 5+ years of people management on the site (#64)"
+      "date": "2026-12-14T13:32:47-06:00",
+      "sha": "ec503f2692d565b859be169dc5878ccea6482213",
+      "message": "Retitle GLG roles to Customer Success and regenerate the résumé PDF"
     },
     {
       "file": "toolkit.html",
       "label": "Toolkit",
-      "date": "2026-12-12T21:17:22Z",
-      "sha": "dc5efa6ef8e14dbefecb247b1b4fb4d09fbbf3a7",
-      "message": "Show 5+ years of people management on the site (#64)"
+      "date": "2026-12-14T13:32:47-06:00",
+      "sha": "ec503f2692d565b859be169dc5878ccea6482213",
+      "message": "Retitle GLG roles to Customer Success and regenerate the résumé PDF"
     },
     {
       "file": "404.html",
       "label": "404",
-      "date": "2026-12-12T21:17:22Z",
-      "sha": "dc5efa6ef8e14dbefecb247b1b4fb4d09fbbf3a7",
-      "message": "Show 5+ years of people management on the site (#64)"
+      "date": "2026-12-14T13:32:47-06:00",
+      "sha": "ec503f2692d565b859be169dc5878ccea6482213",
+      "message": "Retitle GLG roles to Customer Success and regenerate the résumé PDF"
     }
   ],
   "notes": [
+    {
+      "sha": "ec503f2692d565b859be169dc5878ccea6482213",
+      "date": "2026-12-14T13:32:47-06:00",
+      "title": "Retitle GLG roles to Customer Success and regenerate the résumé PDF",
+      "body": "LinkedIn now lists every GLG role under Customer Success at the same level, so the work page, résumé and PDF match it, and FACTS.md keeps the official titles for background checks."
+    },
     {
       "sha": "7c7831408921278a175791348875c8cb8e3c415c",
       "date": "2026-09-26T01:19:29Z",
@@ -184,16 +190,10 @@
       "date": "2026-09-26T01:00:11Z",
       "title": "Rewrite the site copy for readers outside AI, and split the Christie shelf by series",
       "body": "The site was written for people who already know what an agent or RAG is, and the people deciding whether to hire me often do not, so every row now says what the thing does in plain words, the hard terms get one plain line each, and the headline says what I actually do, which is build AI into the tools we already use and test it myself."
-    },
-    {
-      "sha": "47b592cc4cfcdf7993c23d8025e0d6534b090a70",
-      "date": "2026-09-26T01:00:03Z",
-      "title": "Lock every number in FACTS.md and point CLAUDE.md at it",
-      "body": "The same number kept drifting between the homepage, the résumé and the notes whenever a copy edit rounded or reworded it, so there is now one place that says what each number is and where it came from, and if a page disagrees with it the page is wrong."
     }
   ],
   "resume": {
-    "sha": "dc5efa6ef8e14dbefecb247b1b4fb4d09fbbf3a7",
-    "date": "2026-12-12T21:17:22Z"
+    "sha": "ec503f2692d565b859be169dc5878ccea6482213",
+    "date": "2026-12-14T13:32:47-06:00"
   }
 }
