@@ -14,9 +14,9 @@
 import {
   LIFE_FIELD, LIFE_RELATED, PROGRESS,
   RECORDS, CHRISTIE, RING_FIT, READING, PLAYING, OBSERVATIONS, LIFE_NOTES,
-} from '../data/content.js?v=20261223b';
-import { REDUCED, $, $$, esc, onSeen, autoReveal, tween, countUp } from './reveal.js?v=20261223b';
-import { driftChart, revealDrift } from './drift-chart.js?v=20261223b';
+} from '../data/content.js?v=20261223c';
+import { REDUCED, $, $$, esc, onSeen, autoReveal, tween, countUp } from './reveal.js?v=20261223c';
+import { driftChart, revealDrift } from './drift-chart.js?v=20261223c';
 
 // Category hues: same lightness and chroma, hue only. "Built" is the accent.
 const KIND_COLOR = {
@@ -355,7 +355,10 @@ function wireNav() {}
 // The page above the notes is built here, after the browser has already
 // tried to honour #notes, so land on the anchor again once layout settles.
 function honourHash() {
-  const id = decodeURIComponent(location.hash.slice(1));
+  // A stray "%" in the hash makes decodeURIComponent throw, and nothing on
+  // the page has an id like that anyway.
+  let id = '';
+  try { id = decodeURIComponent(location.hash.slice(1)); } catch (e) { return; }
   if (!id) return;
   const go = () => { const el = document.getElementById(id); if (el) el.scrollIntoView({ behavior: 'instant', block: 'start' }); };
   go();

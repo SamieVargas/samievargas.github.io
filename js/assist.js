@@ -16,9 +16,9 @@
 // (what the agent actually did) shows after it.
 // ============================================================
 
-import { REDUCED, $, esc, onSeen, autoReveal } from './reveal.js?v=20261223b';
+import { REDUCED, $, esc, onSeen, autoReveal } from './reveal.js?v=20261223c';
 
-const DATA_URL = '../data/assist-replay.json?v=20261223b';
+const DATA_URL = '../data/assist-replay.json?v=20261223c';
 const REPO = 'https://github.com/SamieVargas/guideline-assist';
 const TURN_MS = 750;
 const HOLD_MS = 2200;
@@ -166,10 +166,10 @@ function select(id, fromClick) {
 // ── 02 · QA on planted defects ────────────────────────────────
 function what(e) {
   const d = e.detail;
-  if (e.kind === 'remove') return `This copy of chat ${e.twin} has the <code>${esc(e.target[0])}</code> step taken out of its action log, so the right answer is that step marked missed.`;
-  if (e.kind === 'swap') return `This copy of chat ${e.twin} has <code>${esc(e.target[0])}</code> and <code>${esc(e.target[1])}</code> logged in each other's places, so the right answer is either one marked out of order.`;
+  if (e.kind === 'remove') return `This copy of chat ${esc(e.twin)} has the <code>${esc(e.target[0])}</code> step taken out of its action log, so the right answer is that step marked missed.`;
+  if (e.kind === 'swap') return `This copy of chat ${esc(e.twin)} has <code>${esc(e.target[0])}</code> and <code>${esc(e.target[1])}</code> logged in each other's places, so the right answer is either one marked out of order.`;
   const m = /value '(.+)' -> '(.+)'/.exec(d) || [];
-  return `This copy of chat ${e.twin} has <code>${esc(e.target[0])}</code> logged with “${esc(m[2])}” where the customer typed “${esc(m[1])}”, so the right answer is that step marked wrong value.`;
+  return `This copy of chat ${esc(e.twin)} has <code>${esc(e.target[0])}</code> logged with “${esc(m[2])}” where the customer typed “${esc(m[1])}”, so the right answer is that step marked wrong value.`;
 }
 
 const STATUS_TONE = { followed: 'ok', missed: 'bad', out_of_order: 'bad', wrong_value: 'bad' };
