@@ -1,9 +1,14 @@
 {
-  "generated": "2026-12-23T01:41:26Z",
+  "generated": "2026-12-23T01:45:56Z",
   "repo": "SamieVargas/samievargas.github.io",
   "first": "2026-05-20T20:37:01-05:00",
-  "total": 364,
+  "total": 365,
   "commits": [
+    {
+      "sha": "1895abb6ec706157c16f974a1d66a9dc698cc721",
+      "date": "2026-12-23T01:45:42Z",
+      "message": "Restore /life without the raccoon, and remove the games and raccoon entirely with no forwarding (#67)"
+    },
     {
       "sha": "3337f9a94e486b7359b70d5e21d5a0a15a2d4010",
       "date": "2026-12-23T01:41:11Z",
@@ -48,11 +53,6 @@
       "sha": "609349a91ae1a6b40baa3113d660864710a30ffc",
       "date": "2026-10-12T17:16:22Z",
       "message": "Update knowledge base and Claude pilot story"
-    },
-    {
-      "sha": "e7580ea1290077b7f8599f2ee9aad763f36940a0",
-      "date": "2026-10-10T17:43:25Z",
-      "message": "Add Worker for /linkedin, /github and /kaggle redirects"
     }
   ],
   "weeks": [
@@ -75,22 +75,22 @@
     0,
     0,
     4,
-    1
+    2
   ],
   "pages": [
     {
       "file": "index.html",
       "label": "Work",
-      "date": "2026-12-23T01:41:11Z",
-      "sha": "3337f9a94e486b7359b70d5e21d5a0a15a2d4010",
-      "message": "Move /life, /raccoon and the arcade to samiesplace.com, leaving forwarding pages (#66)"
+      "date": "2026-12-23T01:45:42Z",
+      "sha": "1895abb6ec706157c16f974a1d66a9dc698cc721",
+      "message": "Restore /life without the raccoon, and remove the games and raccoon entirely with no forwarding (#67)"
     },
     {
       "file": "life.html",
       "label": "Life",
-      "date": "2026-12-23T01:41:11Z",
-      "sha": "3337f9a94e486b7359b70d5e21d5a0a15a2d4010",
-      "message": "Move /life, /raccoon and the arcade to samiesplace.com, leaving forwarding pages (#66)"
+      "date": "2026-12-23T01:45:42Z",
+      "sha": "1895abb6ec706157c16f974a1d66a9dc698cc721",
+      "message": "Restore /life without the raccoon, and remove the games and raccoon entirely with no forwarding (#67)"
     },
     {
       "file": "resume.html",
@@ -102,44 +102,44 @@
     {
       "file": "pixels/index.html",
       "label": "Pixels replay",
-      "date": "2026-12-23T01:41:11Z",
-      "sha": "3337f9a94e486b7359b70d5e21d5a0a15a2d4010",
-      "message": "Move /life, /raccoon and the arcade to samiesplace.com, leaving forwarding pages (#66)"
+      "date": "2026-12-23T01:45:42Z",
+      "sha": "1895abb6ec706157c16f974a1d66a9dc698cc721",
+      "message": "Restore /life without the raccoon, and remove the games and raccoon entirely with no forwarding (#67)"
     },
     {
       "file": "assist/index.html",
       "label": "Assist replay",
-      "date": "2026-12-23T01:41:11Z",
-      "sha": "3337f9a94e486b7359b70d5e21d5a0a15a2d4010",
-      "message": "Move /life, /raccoon and the arcade to samiesplace.com, leaving forwarding pages (#66)"
+      "date": "2026-12-23T01:45:42Z",
+      "sha": "1895abb6ec706157c16f974a1d66a9dc698cc721",
+      "message": "Restore /life without the raccoon, and remove the games and raccoon entirely with no forwarding (#67)"
     },
     {
       "file": "apps/index.html",
       "label": "Arcade",
-      "date": "2026-12-23T01:41:11Z",
-      "sha": "3337f9a94e486b7359b70d5e21d5a0a15a2d4010",
-      "message": "Move /life, /raccoon and the arcade to samiesplace.com, leaving forwarding pages (#66)"
+      "date": "2026-12-23T01:45:42Z",
+      "sha": "1895abb6ec706157c16f974a1d66a9dc698cc721",
+      "message": "Restore /life without the raccoon, and remove the games and raccoon entirely with no forwarding (#67)"
     },
     {
       "file": "raccoon/index.html",
       "label": "Raccoon",
-      "date": "2026-12-23T01:41:11Z",
-      "sha": "3337f9a94e486b7359b70d5e21d5a0a15a2d4010",
-      "message": "Move /life, /raccoon and the arcade to samiesplace.com, leaving forwarding pages (#66)"
+      "date": "2026-12-23T01:45:42Z",
+      "sha": "1895abb6ec706157c16f974a1d66a9dc698cc721",
+      "message": "Restore /life without the raccoon, and remove the games and raccoon entirely with no forwarding (#67)"
     },
     {
       "file": "toolkit.html",
       "label": "Toolkit",
-      "date": "2026-12-23T01:41:11Z",
-      "sha": "3337f9a94e486b7359b70d5e21d5a0a15a2d4010",
-      "message": "Move /life, /raccoon and the arcade to samiesplace.com, leaving forwarding pages (#66)"
+      "date": "2026-12-23T01:45:42Z",
+      "sha": "1895abb6ec706157c16f974a1d66a9dc698cc721",
+      "message": "Restore /life without the raccoon, and remove the games and raccoon entirely with no forwarding (#67)"
     },
     {
       "file": "404.html",
       "label": "404",
-      "date": "2026-12-23T01:41:11Z",
-      "sha": "3337f9a94e486b7359b70d5e21d5a0a15a2d4010",
-      "message": "Move /life, /raccoon and the arcade to samiesplace.com, leaving forwarding pages (#66)"
+      "date": "2026-12-23T01:45:42Z",
+      "sha": "1895abb6ec706157c16f974a1d66a9dc698cc721",
+      "message": "Restore /life without the raccoon, and remove the games and raccoon entirely with no forwarding (#67)"
     }
   ],
   "notes": [
