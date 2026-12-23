@@ -1,9 +1,14 @@
 {
-  "generated": "2026-12-14T19:33:15Z",
+  "generated": "2026-12-23T01:41:26Z",
   "repo": "SamieVargas/samievargas.github.io",
   "first": "2026-05-20T20:37:01-05:00",
-  "total": 363,
+  "total": 364,
   "commits": [
+    {
+      "sha": "3337f9a94e486b7359b70d5e21d5a0a15a2d4010",
+      "date": "2026-12-23T01:41:11Z",
+      "message": "Move /life, /raccoon and the arcade to samiesplace.com, leaving forwarding pages (#66)"
+    },
     {
       "sha": "ec503f2692d565b859be169dc5878ccea6482213",
       "date": "2026-12-14T13:32:47-06:00",
@@ -48,23 +53,17 @@
       "sha": "e7580ea1290077b7f8599f2ee9aad763f36940a0",
       "date": "2026-10-10T17:43:25Z",
       "message": "Add Worker for /linkedin, /github and /kaggle redirects"
-    },
-    {
-      "sha": "f9af10524a753a5d82c3fa5126d38e85b6b9244c",
-      "date": "2026-10-10T17:21:58Z",
-      "message": "Change contact email to me@samievargas.com"
     }
   ],
   "weeks": [
     0,
     0,
-    0,
-    24,
-    8,
-    10,
-    15,
-    10,
-    66,
+    26,
+    16,
+    11,
+    4,
+    22,
+    54,
     27,
     8,
     0,
@@ -75,22 +74,23 @@
     0,
     0,
     0,
-    4
+    4,
+    1
   ],
   "pages": [
     {
       "file": "index.html",
       "label": "Work",
-      "date": "2026-12-14T13:32:47-06:00",
-      "sha": "ec503f2692d565b859be169dc5878ccea6482213",
-      "message": "Retitle GLG roles to Customer Success and regenerate the résumé PDF"
+      "date": "2026-12-23T01:41:11Z",
+      "sha": "3337f9a94e486b7359b70d5e21d5a0a15a2d4010",
+      "message": "Move /life, /raccoon and the arcade to samiesplace.com, leaving forwarding pages (#66)"
     },
     {
       "file": "life.html",
       "label": "Life",
-      "date": "2026-12-14T13:32:47-06:00",
-      "sha": "ec503f2692d565b859be169dc5878ccea6482213",
-      "message": "Retitle GLG roles to Customer Success and regenerate the résumé PDF"
+      "date": "2026-12-23T01:41:11Z",
+      "sha": "3337f9a94e486b7359b70d5e21d5a0a15a2d4010",
+      "message": "Move /life, /raccoon and the arcade to samiesplace.com, leaving forwarding pages (#66)"
     },
     {
       "file": "resume.html",
@@ -102,44 +102,44 @@
     {
       "file": "pixels/index.html",
       "label": "Pixels replay",
-      "date": "2026-12-14T13:32:47-06:00",
-      "sha": "ec503f2692d565b859be169dc5878ccea6482213",
-      "message": "Retitle GLG roles to Customer Success and regenerate the résumé PDF"
+      "date": "2026-12-23T01:41:11Z",
+      "sha": "3337f9a94e486b7359b70d5e21d5a0a15a2d4010",
+      "message": "Move /life, /raccoon and the arcade to samiesplace.com, leaving forwarding pages (#66)"
     },
     {
       "file": "assist/index.html",
       "label": "Assist replay",
-      "date": "2026-12-14T13:32:47-06:00",
-      "sha": "ec503f2692d565b859be169dc5878ccea6482213",
-      "message": "Retitle GLG roles to Customer Success and regenerate the résumé PDF"
+      "date": "2026-12-23T01:41:11Z",
+      "sha": "3337f9a94e486b7359b70d5e21d5a0a15a2d4010",
+      "message": "Move /life, /raccoon and the arcade to samiesplace.com, leaving forwarding pages (#66)"
     },
     {
       "file": "apps/index.html",
       "label": "Arcade",
-      "date": "2026-12-14T13:32:47-06:00",
-      "sha": "ec503f2692d565b859be169dc5878ccea6482213",
-      "message": "Retitle GLG roles to Customer Success and regenerate the résumé PDF"
+      "date": "2026-12-23T01:41:11Z",
+      "sha": "3337f9a94e486b7359b70d5e21d5a0a15a2d4010",
+      "message": "Move /life, /raccoon and the arcade to samiesplace.com, leaving forwarding pages (#66)"
     },
     {
       "file": "raccoon/index.html",
       "label": "Raccoon",
-      "date": "2026-12-14T13:32:47-06:00",
-      "sha": "ec503f2692d565b859be169dc5878ccea6482213",
-      "message": "Retitle GLG roles to Customer Success and regenerate the résumé PDF"
+      "date": "2026-12-23T01:41:11Z",
+      "sha": "3337f9a94e486b7359b70d5e21d5a0a15a2d4010",
+      "message": "Move /life, /raccoon and the arcade to samiesplace.com, leaving forwarding pages (#66)"
     },
     {
       "file": "toolkit.html",
       "label": "Toolkit",
-      "date": "2026-12-14T13:32:47-06:00",
-      "sha": "ec503f2692d565b859be169dc5878ccea6482213",
-      "message": "Retitle GLG roles to Customer Success and regenerate the résumé PDF"
+      "date": "2026-12-23T01:41:11Z",
+      "sha": "3337f9a94e486b7359b70d5e21d5a0a15a2d4010",
+      "message": "Move /life, /raccoon and the arcade to samiesplace.com, leaving forwarding pages (#66)"
     },
     {
       "file": "404.html",
       "label": "404",
-      "date": "2026-12-14T13:32:47-06:00",
-      "sha": "ec503f2692d565b859be169dc5878ccea6482213",
-      "message": "Retitle GLG roles to Customer Success and regenerate the résumé PDF"
+      "date": "2026-12-23T01:41:11Z",
+      "sha": "3337f9a94e486b7359b70d5e21d5a0a15a2d4010",
+      "message": "Move /life, /raccoon and the arcade to samiesplace.com, leaving forwarding pages (#66)"
     }
   ],
   "notes": [
