@@ -16,13 +16,10 @@ I have been in operations for eight years building systems that did not exist be
 | Page | Route | What it is |
 | --- | --- | --- |
 | Work | `/` | The portfolio: Field discovery, Signal and Brain Dump as working case studies, the annotated Instacart and inspection projects, experience, skills, and contact. |
-| Life | `/life` | The personal half, split off the homepage so it stops standing between a hiring manager and the projects. The field, the raccoon, the Christie ledger, the notes carousel, the dragon. |
-| Apps | `/apps` | The arcade, fifteen small browser apps that each do one thing. |
 | Pixels | `/pixels` | The Life in Pixels replay, all twenty-six eval questions played back from the recorded run with the chunking ablation and the MCP server. |
 | Assist | `/assist` | The Guideline Assist replay, six recorded support chats with the suggestion shown before each turn, the QA on planted defects, and the context ablation. |
 | Toolkit | `/toolkit` | How the site is built, linked from the homepage footer: tokens, components, the `<head>` block, the copy decisions, and a change log that writes itself. |
 | Résumé | `/resume` | A printable one-file résumé, with `Resume.pdf` generated from it. |
-| Raccoon | `/raccoon` | The raccoon invoice, which is exactly what it sounds like. |
 
 Three more routes on the same domain are served from their own repos, because each one is an app with its own Worker and its own evals:
 
