@@ -8,11 +8,11 @@
 import {
   HERO_LOG, SPINE, FD_SEGMENTS, FD_MATCH, FD_RECORD, FD_CASE, FD_INJECTION,
   PX_REPLAY, AS_REPLAY, SIGNAL_PILE, BD_V3, BD_TUNING, DAG, REORDER, ATX_DRIFT,
-  ROLES, SKILL_AREAS, CERT_LIST, OFF_CLOCK, CONTACT_CMD, CONTACT_LINKS,
+  ROLES, SKILL_AREAS, CERT_LIST, CONTACT_CMD, CONTACT_LINKS,
   RESULT_FIELDS, RESULTS,
-} from '../data/content.js?v=20261214a';
-import { driftChart, revealDrift } from './drift-chart.js?v=20261214a';
-import { REDUCED, $, $$, esc, onSeen, autoReveal, tween, countUp, typeText, wait, wireCopyEmail } from './reveal.js?v=20261214a';
+} from '../data/content.js?v=20261223a';
+import { driftChart, revealDrift } from './drift-chart.js?v=20261223a';
+import { REDUCED, $, $$, esc, onSeen, autoReveal, tween, countUp, typeText, wait, wireCopyEmail } from './reveal.js?v=20261223a';
 
 const on = (el, ms = 0) => { if (!el) return; if (REDUCED || !ms) el.classList.add('is-on'); else setTimeout(() => el.classList.add('is-on'), ms); };
 const hue = (h, l = 0.52, c = 0.12) => `oklch(${l} ${c} ${h})`;
@@ -442,11 +442,6 @@ function skills() {
   }));
 }
 
-// ── Off the clock: three door rows slide in ──────────────────
-function offClock() {
-  $('#oc-doors').innerHTML = OFF_CLOCK.map((d, i) => `
-    <a class="oc__door rv rv--x" style="--d:${(0.2 + i * 0.15).toFixed(2)}s" href="${esc(d.href)}"><span><strong>${esc(d.name)}</strong><em>${esc(d.line)}</em></span><span>${esc(d.cta)}</span></a>`).join('');
-}
 
 // ── Contact: the command lines type in ───────────────────────
 function contact() {
@@ -482,7 +477,6 @@ bdTuning();
 analysis();
 experience();
 skills();
-offClock();
 contact();
 wireCopyEmail();
 autoReveal();

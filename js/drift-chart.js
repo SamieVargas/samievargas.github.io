@@ -1,6 +1,6 @@
 // ============================================================
 // js/drift-chart.js
-// The ATX Foodie drift line, shared by the work page and /life#notes.
+// The ATX Foodie drift line, drawn on the work page.
 // A real y-scale with whole-point gridlines, so a two-point change
 // reads as two points, flipped the way the notebook draws it because a
 // higher score here is more violations, so down is worse, dots on the first and last inspection with
@@ -8,7 +8,7 @@
 // since the line uses a non-scaling stroke).
 // ============================================================
 
-import { REDUCED, esc, tween } from './reveal.js?v=20261214a';
+import { REDUCED, esc, tween } from './reveal.js?v=20261223a';
 
 // Whole-point bounds around the data, e.g. 89.8–92.6 → 89–93.
 function bounds(scores) {
