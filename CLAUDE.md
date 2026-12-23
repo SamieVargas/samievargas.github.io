@@ -23,4 +23,4 @@ No em dashes. Run-on sentences joined with commas and "and", no punchy fragments
 
 - Numbers that reach a page trace to a results file, a notebook or the code; the comments in `data/content.js` say where, and `FACTS.md` holds the locked copy.
 - Bump the `?v=` token on every page and module import in one pass when `css/`, `js/` or `data/` changes (see the root README).
-- `/life`, `/raccoon` and `/apps` moved to samiesplace.com, and the files left at those paths only forward there.
+- The games and the raccoon story moved to samiesplace.com and are no longer part of this site.
