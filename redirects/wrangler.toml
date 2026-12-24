@@ -2,6 +2,11 @@ name = "samievargas-redirects"
 main = "worker.js"
 compatibility_date = "2026-10-01"
 
+# Only the three routes below answer: no *.workers.dev address and no
+# per-version preview URLs for this Worker.
+workers_dev = false
+preview_urls = false
+
 routes = [
   { pattern = "samievargas.com/linkedin*", zone_name = "samievargas.com" },
   { pattern = "samievargas.com/github*", zone_name = "samievargas.com" },
